@@ -1,10 +1,16 @@
 {
-  "client_id": "https://geraldino2.github.io/aboutyou-cimd-probe/client.json",
+  "client_id": "https://apolo2.xyz/aboutyou-cimd-probe/client.json",
   "client_name": "aboutyou-cimd-probe",
   "client_uri": "https://geraldino2.github.io/aboutyou-cimd-probe/",
-  "redirect_uris": ["https://geraldino2.github.io/aboutyou-cimd-probe/callback"],
-  "grant_types": ["authorization_code"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "https://geraldino2.github.io/aboutyou-cimd-probe/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "application_type": "web"
 }
